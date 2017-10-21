@@ -4,4 +4,4 @@ Welcome to the *GCIT1003: IT for success of Everyday life and work* students wik
 
 
 ## 说明
-* Wiki 中以以往学生容易有疑惑的知识点为单位，建立页面进行详细的解释。
+* Wiki 中以容易有疑惑的知识点为单位，建立页面进行详细的解释。
