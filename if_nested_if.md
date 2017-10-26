@@ -28,5 +28,5 @@ IF(a > b, "a is bigger", "b is bigger")
 *说法来自 Microsoft Office 支持
 
 > reference:
-> https://support.office.com/en-us/article/IF-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2
-> https://support.office.com/en-us/article/IF-function-%E2%80%93-nested-formulas-and-avoiding-pitfalls-0b22ff44-f149-44ba-aeb5-4ef99da241c8?ui=en-US&rs=en-US&ad=US
+> 1. https://support.office.com/en-us/article/IF-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2
+> 2. https://support.office.com/en-us/article/IF-function-%E2%80%93-nested-formulas-and-avoiding-pitfalls-0b22ff44-f149-44ba-aeb5-4ef99da241c8?ui=en-US&rs=en-US&ad=US
