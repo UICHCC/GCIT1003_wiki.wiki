@@ -5,6 +5,8 @@
 2. Introduction to computers
 3. IT Companies
 4. Number Systems
+  - [补码](https://github.com/UICHCC/GCIT1003_wiki/wiki/complement)
+  - [溢出](https://github.com/UICHCC/GCIT1003_wiki/wiki/Overflow)
 5. Data Representation
 6. The Internet
 7. Computer Security and Ethics
@@ -17,6 +19,7 @@
 4. Word Processing
 5. Presentations
 6. Excel
+  - [IF 函数和嵌套 IF 函数](https://github.com/UICHCC/GCIT1003_wiki/wiki/if_nested_if)
 7. Image Processing
 8. Video Processing
 
@@ -53,4 +56,4 @@
 1. HTML
 2. CSS
 3. SQL
-4. LaTex
+4. LaTeX
