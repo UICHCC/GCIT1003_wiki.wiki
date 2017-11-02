@@ -20,6 +20,7 @@
 5. Presentations
 6. Excel
   - [IF 函数和嵌套 IF 函数](https://github.com/UICHCC/GCIT1003_wiki/wiki/if_nested_if)
+  - [Office 帮助培训的使用](https://github.com/UICHCC/GCIT1003_wiki/wiki/Office_Help_n_Training)
 7. Image Processing
 8. Video Processing
 
